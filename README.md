@@ -27,26 +27,29 @@ Your support fuels my innovation! There are several ways to help:
 
 - **Open Source** — Keeping the spirit of open-source alive through projects anyone can improve upon
 - **Continuous Learning** — Expanding my knowledge daily across new technologies and methodologies
-- **Server Administration** — Building and maintaining robust infrastructure solutions
-- **Game Development & Modding** — Creating magical experiences through code
+- **Game Server Dockerization** — Building resilient, self-hosted dedicated servers (Valheim, Palworld, Enshrouded, FoundryVTT) with Rust and Docker
+- **CI/CD & Infrastructure** — Reusable GitHub Actions workflows and automation tooling for consistent, low-friction pipelines
 
 ## Current Projects & Adventures
 
 ### Learning & Growth
 
 - Mastering server administration and infrastructure management
-- Exploring game modding and DLL decompilation
+- Exploring Rust, WebAssembly, and game modding
 
 ### Building
 
-- [Valheim Server](https://github.com/mbround18/valheim-docker) — A robust server for Vikings and their adventures
-- [Critical Failure](https://github.com/mbround18/critical-failure) — D&D companion tools
-- [Terra Kube](https://github.com/mbround18/terra-kube) — Kubernetes automation with JSON
-- Python Call of Cthulhu character manager (coming soon)
+- [Valheim Docker](https://github.com/mbround18/valheim-docker) — Resilient dedicated server manager for Vikings and their adventures (830+ ⭐)
+- [Palworld Docker](https://github.com/mbround18/palworld-docker) — Dockerized Palworld dedicated server toolkit
+- [Enshrouded Docker](https://github.com/mbround18/enshrouded-docker) — Dockerized Enshrouded dedicated server toolkit
+- [FoundryVTT Docker](https://github.com/mbround18/foundryvtt-docker) — Simple Docker image for hosting FoundryVTT
+- [gh-reusable](https://github.com/mbround18/gh-reusable) — Reusable GitHub Actions workflows and composite actions for CI/CD
+- [Foundry Anvil](https://github.com/mbround18/foundry-anvil) — CLI to scaffold FoundryVTT modules
+- WikiJS ecosystem — [Meilisearch module](https://github.com/mbround18/wikijs-module-meilisearch) and [Meilisearch Operator](https://github.com/mbround18/meilisearch-operator) for fast, self-hosted search
 
 ### Communities
 
-- Running D&D campaigns and adventures through [DND Apps](https://github.com/dnd-apps)
+- Running D&D campaigns and building VTT tooling ([vtt-maps](https://github.com/mbround18/vtt-maps), FoundryVTT modules) through [DND Apps](https://github.com/dnd-apps)
 - Hosting collaborative gaming experiences
 
 ## Education & Credentials
@@ -64,9 +67,9 @@ Your support fuels my innovation! There are several ways to help:
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mbround18&show_icons=true&theme=radical)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mbround18&show_icons=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mbround18&layout=compact&theme=radical)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=mbround18&layout=compact&theme=radical)
 
 ---
 
