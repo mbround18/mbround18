@@ -20,6 +20,7 @@ Your support fuels my innovation! There are several ways to help:
 - [![Amazon Wishlist](https://img.shields.io/badge/Amazon-Support%20with%20Items-purple?style=flat-square&logo=amazon)](https://www.amazon.com/hz/wishlist/ls/O3G0LKSUFKWL?type=wishlist&filter=unpurchased&sort=priority&viewType=list)
 
 [Learn more about why I seek sponsors →](https://github.com/mbround18/oss-development-breakdown)
+[Funding Policy](./FUNDING.md)
 
 ## What I'm Passionate About
 
