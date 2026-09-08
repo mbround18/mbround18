@@ -1,0 +1,15 @@
+[package]
+name = "readme"
+version = "0.1.0"
+description = "Generates the mbround18/mbround18 profile README from profile.toml"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde.workspace = true
+toml.workspace = true

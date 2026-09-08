@@ -1,0 +1,16 @@
+[workspace]
+resolver = "3"
+members = ["crates/readme"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+repository = "https://github.com/mbround18/mbround18"
+authors = ["Michael Bruno <michael.bruno1337@gmail.com>"]
+
+[workspace.dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"

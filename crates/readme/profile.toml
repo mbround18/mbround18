@@ -1,0 +1,238 @@
+# Source of truth for README.md. Edit here, then run `cargo run -p readme`.
+
+[identity]
+name = "Michael Bruno"
+tagline = "Open-source builder · Rust & Docker · Game server infrastructure"
+location = "Portland, Oregon"
+website = "https://michael.bruno.fyi"
+bio = "I like to keep learning. My goal is to study as much as possible and keep creating interesting things."
+github = "mbround18"
+
+[[socials]]
+label = "Website"
+url = "https://michael.bruno.fyi"
+color = "1f6feb"
+logo = "hugo"
+
+[[socials]]
+label = "dev.to"
+url = "https://dev.to/mbround18"
+color = "0A0A0A"
+logo = "devdotto"
+
+[[socials]]
+label = "LinkedIn"
+url = "https://links.boop.ninja/linkedin"
+color = "0077B5"
+logo = "linkedin"
+
+[[socials]]
+label = "GitLab"
+url = "https://links.boop.ninja/gitlab"
+color = "330F63"
+logo = "gitlab"
+
+[[socials]]
+label = "Instagram"
+url = "https://links.boop.ninja/instagram"
+color = "E4405F"
+logo = "instagram"
+
+[[socials]]
+label = "Discord"
+url = "https://links.boop.ninja/discord"
+color = "5865F2"
+logo = "discord"
+discord_server_id = "685039061425061888"
+
+# --- project sections ------------------------------------------------------
+
+[[sections]]
+title = "🐳 Game Server Infrastructure"
+blurb = "Dockerized, self-hosted dedicated servers built for resiliency — automatic updates, backups, and a friendly CLI."
+
+[[sections.projects]]
+repo = "valheim-docker"
+description = "Valheim dedicated server manager powered by Odin — auto-updates, world backups, mod support"
+
+[[sections.projects]]
+repo = "enshrouded-docker"
+description = "Launch an Enshrouded dedicated server in a snap"
+
+[[sections.projects]]
+repo = "palworld-docker"
+description = "Palworld server toolkit with `casual` / `normal` / `hard` presets and deep customization"
+
+[[sections.projects]]
+repo = "foundryvtt-docker"
+description = "Simple, tidy Docker image for hosting FoundryVTT"
+
+[[sections.projects]]
+repo = "vein-docker"
+description = "VEIN dedicated server in minutes"
+
+[[sections.projects]]
+repo = "hytale"
+description = "Hytale dedicated server container — Compose and Helm ready"
+
+[[sections.projects]]
+repo = "steamcmd-bases"
+description = "Shared SteamCMD base images the servers above build on"
+
+[[sections.projects]]
+repo = "game-server-management"
+description = "Rust CLI tooling distilled from lessons learned across all of the above"
+
+[[sections]]
+title = "⚙️ CI/CD, Infra & Developer Tools"
+
+[[sections.projects]]
+repo = "paws"
+description = "Run-anywhere CI/CD on Dagger, shipped as a single Rust binary — same pipeline in CI and on your laptop"
+
+[[sections.projects]]
+repo = "gh-reusable"
+description = "Reusable GitHub Actions workflows and composite actions"
+
+[[sections.projects]]
+repo = "setup-osxcross"
+description = "Action for cross-compiling Linux → macOS"
+
+[[sections.projects]]
+repo = "redirect"
+description = "Drop-in redirection service — Docker and Kubernetes friendly"
+
+[[sections.projects]]
+repo = "meilisearch-operator"
+description = "Kubernetes operator for self-hosted Meilisearch"
+
+[[sections.projects]]
+repo = "wikijs-module-meilisearch"
+description = "Wicked-fast search for Wiki.js"
+
+[[sections]]
+title = "🎲 Tabletop & Community"
+outro = "More lives over at [**@dnd-apps**](https://github.com/dnd-apps), where I run campaigns and build the tooling around them."
+
+[[sections.projects]]
+repo = "vtt-maps"
+description = "Custom-made D&D virtual tabletop maps, free for anyone's campaign"
+
+[[sections.projects]]
+repo = "foundry-anvil"
+description = "CLI to scaffold FoundryVTT modules"
+
+[[sections.projects]]
+repo = "hammock"
+description = "Self-hosted Discord voice-to-text bot — we use it to recap D&D sessions"
+
+[[sections.projects]]
+repo = "hytale-modding-template"
+description = "Hytale plugin template with Docker, Gradle, and CI/CD wired up"
+
+# --- tech stack ------------------------------------------------------------
+
+[stack]
+title = "🧰 Tech I Reach For"
+items = [
+  { name = "Rust", color = "000000", logo = "rust" },
+  { name = "Docker", color = "2496ED", logo = "docker" },
+  { name = "Kubernetes", color = "326CE5", logo = "kubernetes" },
+  { name = "TypeScript", color = "3178C6", logo = "typescript" },
+  { name = "Node.js", color = "339933", logo = "nodedotjs" },
+  { name = "Python", color = "3776AB", logo = "python" },
+  { name = "Go", color = "00ADD8", logo = "go" },
+  { name = "WebAssembly", color = "654FF0", logo = "webassembly" },
+  { name = "GitHub Actions", color = "2088FF", logo = "githubactions" },
+  { name = "Terraform", color = "844FBA", logo = "terraform" },
+  { name = "Linux", color = "FCC624", logo = "linux", logo_color = "black" },
+]
+
+# --- stats -----------------------------------------------------------------
+
+[stats]
+title = "📊 By the Numbers"
+theme = "radical"
+
+[[stats.cards]]
+url = "https://github-stats-extended.vercel.app/api?username={user}&show_icons=true&theme={theme}&hide_border=true&bg_color=00000000"
+alt = "GitHub stats"
+
+[[stats.cards]]
+url = "https://github-stats-extended.vercel.app/api/top-langs/?username={user}&layout=compact&theme={theme}&hide_border=true&bg_color=00000000&langs_count=8"
+alt = "Top languages"
+
+[[stats.cards]]
+url = "https://github-readme-streak-stats.herokuapp.com/?user={user}&theme={theme}&hide_border=true&background=00000000"
+alt = "Contribution streak"
+break_before = true
+
+# --- support ---------------------------------------------------------------
+
+[support]
+title = "💚 Support My Work"
+blurb = "Sponsorship covers infrastructure, test servers, and the late nights that keep these projects maintained."
+
+[[support.badges]]
+label = "GitHub Sponsors"
+url = "https://github.com/sponsors/mbround18"
+color = "EA4AAA"
+logo = "githubsponsors"
+
+[[support.badges]]
+label = "Ko-fi"
+url = "https://ko-fi.com/mbround18"
+color = "FF5E5B"
+logo = "kofi"
+
+[[support.badges]]
+label = "Wishlist"
+url = "https://www.amazon.com/hz/wishlist/ls/O3G0LKSUFKWL?type=wishlist&filter=unpurchased&sort=priority&viewType=list"
+color = "FF9900"
+logo = "amazon"
+
+[[support.links]]
+label = "📄 Where the money goes"
+url = "https://github.com/mbround18/oss-development-breakdown"
+
+[[support.links]]
+label = "📋 Funding policy"
+url = "./FUNDING.md"
+
+# --- education -------------------------------------------------------------
+
+[education]
+summary = "🎓 Education &amp; Credentials"
+degrees_heading = "Degrees — University of Phoenix"
+certifications_heading = "Certifications"
+
+[[education.degrees]]
+credential = "Master of Information Systems"
+completed = "Dec 2021"
+
+[[education.degrees]]
+credential = "Graduate Certificate, Cyber Security"
+completed = "Dec 2021"
+
+[[education.degrees]]
+credential = "B.S. Information Technology"
+completed = "Mar 2020"
+
+[[education.degrees]]
+credential = "Certificate, Advanced Software Development"
+completed = "Sep 2019"
+
+[[education.certifications]]
+name = "Google AI Essentials"
+badge_image = "https://images.credly.com/size/150x150/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png"
+url = "https://www.credly.com/badges/8a5f84aa-49c9-4caa-84eb-a5488722304d"
+
+# --- footer ----------------------------------------------------------------
+
+[footer]
+closing = "Thanks for stopping by — let's build something."
+
+[footer.image]
+url = "https://media1.giphy.com/media/WtDaSUB8GDiRW/giphy.gif?cid=ecf05e478ce65509bcae2b4f667ee0378cd5e1a2ab70584d&rid=giphy.gif"
+alt = "Let's make magic happen"
+width = 320
